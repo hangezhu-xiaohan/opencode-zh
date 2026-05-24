@@ -2,17 +2,13 @@
   "_meta": {
     "opencode_version": "1.15.10",
     "encoding": "utf-8",
-    "generated_at": "2026-05-24T00:00:00Z"
+    "generated_at": "2026-05-24T00:00:00Z",
+    "notes": "付技术者风格：术语保留 (opencode, MCP, GitHub, JSON, URL, token, bash, shell, PR, tui)；中英文之间留空格（除非字节预算不允许）。"
   },
   "entries": {
     "cli.command_desc.start_opencode_tui": {
       "en": "start opencode tui",
       "zh": "启用opencode tui",
-      "status": "translated"
-    },
-    "cli.command_desc.manage_mcp": {
-      "en": "manage MCP",
-      "zh": "管理 MCP",
       "status": "translated"
     },
     "cli.command_desc.show_help": {
@@ -43,6 +39,156 @@
     "cli.command_desc.database_tools": {
       "en": "database tools",
       "zh": "数据库",
+      "status": "translated"
+    },
+    "cli.command_desc.generate_shell_completion_scri": {
+      "en": "generate shell completion script",
+      "zh": "生成 shell 自动补全脚本",
+      "status": "translated"
+    },
+    "cli.command_desc.show_token_usage_and_cost_stat": {
+      "en": "show token usage and cost statistics",
+      "zh": "显示 token 使用与费用统计",
+      "status": "translated"
+    },
+    "cli.command_desc.manage_ai_providers_and_creden": {
+      "en": "manage AI providers and credentials",
+      "zh": "管理 AI 模型供应商与凭证",
+      "status": "translated"
+    },
+    "cli.command_desc.upgrade_opencode_to_the_latest": {
+      "en": "upgrade opencode to the latest",
+      "zh": "升级 opencode 到最新",
+      "status": "translated"
+    },
+    "cli.command_desc.uninstall_opencode_and_remove": {
+      "en": "uninstall opencode and remove all related files",
+      "zh": "卸载 opencode 及全部相关文件",
+      "status": "translated"
+    },
+    "cli.command_desc.start_opencode_server_and_open": {
+      "en": "start opencode server and open web interface",
+      "zh": "启动服务并打开网页界面",
+      "status": "translated"
+    },
+    "cli.command_desc.export_session_data_as_json": {
+      "en": "export session data as JSON",
+      "zh": "导出会话为 JSON",
+      "status": "translated"
+    },
+    "cli.command_desc.import_session_data_from_json": {
+      "en": "import session data from JSON file or URL",
+      "zh": "从 JSON 文件或 URL 导入会话",
+      "status": "translated"
+    },
+    "cli.command_desc.manage_github_agent": {
+      "en": "manage GitHub agent",
+      "zh": "管理 GitHub代理",
+      "status": "translated"
+    },
+    "cli.command_desc.fetch_and_checkout_a_github_pr": {
+      "en": "fetch and checkout a GitHub PR branch",
+      "zh": "拉取并签出 GitHub PR 分支",
+      "status": "translated"
+    },
+    "cli.command_desc.install_plugin_and_update_conf": {
+      "en": "install plugin and update config",
+      "zh": "安装插件并更新配置",
+      "status": "translated"
+    },
+    "cli.command_desc.attach_to_a_running_opencode_s": {
+      "en": "attach to a running opencode server",
+      "zh": "连接运行中的 opencode 服务",
+      "status": "translated"
+    },
+    "cli.command_desc.run_opencode_with_a_message": {
+      "en": "run opencode with a message",
+      "zh": "带消息运行 opencode",
+      "status": "translated"
+    },
+    "cli.command_desc.debugging_and_troubleshooting": {
+      "en": "debugging and troubleshooting tools",
+      "zh": "调试与故障排查工具",
+      "status": "translated"
+    },
+    "cli.command_desc.attach_to_a_running_opencode_s_2": {
+      "en": "attach to a running opencode server (e.g., http://localhost:4096)",
+      "zh": "附加到运行中的 opencode 服务 (如 http://localhost:4096)",
+      "status": "translated"
+    },
+    "cli.command_desc.upgrade_opencode_to_the_latest_2": {
+      "en": "upgrade opencode to the latest or a specific version",
+      "zh": "升级 opencode 到最新或指定版本",
+      "status": "translated"
+    },
+    "cli.command_desc.manage_mcp_model_context_proto": {
+      "en": "manage MCP (Model Context Protocol) servers",
+      "zh": "管理 MCP (模型上下文协议) 服务",
+      "status": "translated"
+    },
+    "cli.command_desc.fetch_and_checkout_a_github_pr_2": {
+      "en": "fetch and checkout a GitHub PR branch, then run opencode",
+      "zh": "拉取并签出 GitHub PR 分支后运行 opencode",
+      "status": "translated"
+    },
+    "tool.description.lists_files_in_current_directo": {
+      "en": "Lists files in current directory",
+      "zh": "列出当前目录的文件",
+      "status": "translated"
+    },
+    "tool.description.performs_exact_string_replacem": {
+      "en": "Performs exact string replacements in files",
+      "zh": "对文件执行精确字符串替换",
+      "status": "translated"
+    },
+    "tool.description.read_a_file_or_directory_from": {
+      "en": "Read a file or directory from the local filesystem",
+      "zh": "从本地文件系统读取文件或目录",
+      "status": "translated"
+    },
+    "tool.description.fast_file_pattern_matching_to": {
+      "en": "- Fast file pattern matching tool",
+      "zh": "- 快速文件路径匹配工具",
+      "status": "translated"
+    },
+    "tool.description.fast_content_search_tool": {
+      "en": "- Fast content search tool",
+      "zh": "- 快速内容搜索工具",
+      "status": "translated"
+    },
+    "tool.description.executes_a_given_bash_command": {
+      "en": "Executes a given bash command",
+      "zh": "执行给定的 bash 命令",
+      "status": "translated"
+    },
+    "tool.description.writes_a_file_to_the_local_fil": {
+      "en": "Writes a file to the local filesystem",
+      "zh": "写入文件到本地文件系统",
+      "status": "translated"
+    },
+    "tool.description.fetches_content_from_a_specifi": {
+      "en": "Fetches content from a specified URL",
+      "zh": "从指定 URL 拉取内容",
+      "status": "translated"
+    },
+    "tool.description.launch_a_new_agent_to_handle_c": {
+      "en": "Launch a new agent to handle complex",
+      "zh": "启动新代理处理复杂任务",
+      "status": "translated"
+    },
+    "tool.description.create_and_maintain_a_structur": {
+      "en": "Create and maintain a structured task list",
+      "zh": "创建并维护结构化任务列表",
+      "status": "translated"
+    },
+    "tool.description.use_this_tool_when_you_need_to": {
+      "en": "Use this tool when you need to ask the user",
+      "zh": "需要向用户提问时使用此工具",
+      "status": "translated"
+    },
+    "other.start_acp_agent_client_protoco": {
+      "en": "start ACP (Agent Client Protocol) server",
+      "zh": "启动 ACP 代理客户端协议服务",
       "status": "translated"
     }
   }
