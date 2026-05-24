@@ -1,0 +1,40 @@
+# Tier-1 锚定：yargs 命令描述
+start opencode tui
+generate shell completion script
+manage MCP
+show help
+show token usage and cost statistics
+manage AI providers and credentials
+manage agents
+upgrade opencode to the latest
+uninstall opencode and remove all related files
+starts a headless opencode server
+start opencode server and open web interface
+list all available models
+export session data as JSON
+import session data from JSON file or URL
+manage GitHub agent
+fetch and checkout a GitHub PR branch
+manage sessions
+install plugin and update config
+database tools
+start ACP (Agent Client Protocol) server
+attach to a running opencode server
+run opencode with a message
+debugging and troubleshooting tools
+
+# Tier-1 锚定：工具 description 显著前缀
+Lists files in current directory
+Performs exact string replacements in files
+Read a file or directory from the local filesystem
+- Fast file pattern matching tool
+- Fast content search tool
+Executes a given bash command
+Writes a file to the local filesystem
+Fetches content from a specified URL
+Launch a new agent to handle complex
+Create and maintain a structured task list
+Use this tool when you need to ask the user
+
+# Tier-1 锚定：系统提示主体
+You are OpenCode, the best coding agent on the planet.

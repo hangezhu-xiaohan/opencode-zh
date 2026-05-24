@@ -1,0 +1,11 @@
+^https?://
+@[A-Za-z0-9.-]+\.(com|org|net|io|dev)
+\\\\
+\$\{
+^[a-z][a-z0-9_-]*\.[a-z][a-z0-9_-]*\.[a-z]
+^Matcher error:
+^To override, set the environment variable
+^bun:
+^node:
+\.test\.[a-z]+$
+^[A-Z_]+=[A-Z_]+
