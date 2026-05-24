@@ -1,0 +1,21 @@
+{
+  "name": "opencode-i18n",
+  "version": "0.1.0",
+  "description": "汉化 opencode 二进制：等长字节替换工具链",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "opencode-i18n-extract": "./bin/extract.mjs",
+    "opencode-i18n-apply": "./bin/apply.mjs",
+    "opencode-i18n-verify": "./bin/verify.mjs",
+    "opencode-i18n-diff": "./bin/diff-versions.mjs"
+  },
+  "scripts": {
+    "test": "node --test tests/",
+    "test:unit": "node --test tests/scan.test.mjs tests/classify.test.mjs tests/patch.test.mjs tests/io.test.mjs",
+    "test:integration": "node --test tests/integration.test.mjs"
+  }
+}

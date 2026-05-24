@@ -1,0 +1,5 @@
+node_modules/
+catalog/strings.next.json
+catalog/overflow.json
+*.bak
+tests/fixtures/*.bin
