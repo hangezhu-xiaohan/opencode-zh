@@ -1,0 +1,49 @@
+{
+  "_meta": {
+    "opencode_version": "1.15.10",
+    "encoding": "utf-8",
+    "generated_at": "2026-05-24T00:00:00Z"
+  },
+  "entries": {
+    "cli.command_desc.start_opencode_tui": {
+      "en": "start opencode tui",
+      "zh": "启用opencode tui",
+      "status": "translated"
+    },
+    "cli.command_desc.manage_mcp": {
+      "en": "manage MCP",
+      "zh": "管理 MCP",
+      "status": "translated"
+    },
+    "cli.command_desc.show_help": {
+      "en": "show help",
+      "zh": "帮助",
+      "status": "translated"
+    },
+    "cli.command_desc.manage_agents": {
+      "en": "manage agents",
+      "zh": "管理代理",
+      "status": "translated"
+    },
+    "cli.command_desc.starts_a_headless_opencode_ser": {
+      "en": "starts a headless opencode server",
+      "zh": "启动无头opencode服务",
+      "status": "translated"
+    },
+    "cli.command_desc.list_all_available_models": {
+      "en": "list all available models",
+      "zh": "列出全部可用模型",
+      "status": "translated"
+    },
+    "cli.command_desc.manage_sessions": {
+      "en": "manage sessions",
+      "zh": "管理会话",
+      "status": "translated"
+    },
+    "cli.command_desc.database_tools": {
+      "en": "database tools",
+      "zh": "数据库",
+      "status": "translated"
+    }
+  }
+}
