@@ -38,3 +38,23 @@ Use this tool when you need to ask the user
 
 # Tier-1 锚定：系统提示主体
 You are OpenCode, the best coding agent on the planet.
+
+# Tier-1 锚定：--help 的 Positionals
+path to start opencode in
+
+# Tier-1 锚定：--help 的 Options
+show version number
+print logs to stderr
+log level
+run without external plugins
+port to listen on
+hostname to listen on
+enable mDNS service discovery (defaults hostname to 0.0.0.0)
+custom domain name for mDNS service (default: opencode.local)
+additional domains to allow for CORS
+model to use in the format of provider/model
+continue the last session
+session id to continue
+fork the session when continuing (use with --continue or --session)
+prompt to use
+agent to use

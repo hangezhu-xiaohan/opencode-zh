@@ -3,16 +3,16 @@
     "opencode_version": "1.15.10",
     "binary_sha256": "7b2895816fd42c872f271e30ee151890785eafdbe6b3f597e96c31c35d288a84",
     "binary_size": 144091264,
-    "generated_at": "2026-05-24T06:23:09.032Z",
+    "generated_at": "2026-05-24T07:15:36.805Z",
     "stats": {
-      "tier1": 39,
+      "tier1": 55,
       "tier2": 1065,
-      "tier3": 130490,
+      "tier3": 130475,
       "blocked": 3340,
       "dup": 289
     },
     "sources": {
-      "seeds": 37,
+      "seeds": 66,
       "quoted": 857,
       "runs": 255949
     }
@@ -403,6 +403,195 @@
       "tier": 1,
       "category": "system_prompt",
       "next_byte": "0x0a",
+      "source": "seed"
+    },
+    "other.path_to_start_opencode_in": {
+      "en": "path to start opencode in",
+      "offsets": [
+        96046495
+      ],
+      "max_bytes": 25,
+      "tier": 1,
+      "category": "other",
+      "next_byte": "0x22",
+      "source": "seed"
+    },
+    "cli.command_desc.show_version_number": {
+      "en": "show version number",
+      "offsets": [
+        96137485
+      ],
+      "max_bytes": 19,
+      "tier": 1,
+      "category": "cli.command_desc",
+      "next_byte": "0x22",
+      "source": "seed"
+    },
+    "other.print_logs_to_stderr": {
+      "en": "print logs to stderr",
+      "offsets": [
+        96137562
+      ],
+      "max_bytes": 20,
+      "tier": 1,
+      "category": "other",
+      "next_byte": "0x22",
+      "source": "seed"
+    },
+    "other.log_level": {
+      "en": "log level",
+      "offsets": [
+        327234,
+        96137631,
+        102980758
+      ],
+      "max_bytes": 9,
+      "tier": 1,
+      "category": "other",
+      "next_byte": "0x2c",
+      "source": "seed"
+    },
+    "other.run_without_external_plugins": {
+      "en": "run without external plugins",
+      "offsets": [
+        96137723
+      ],
+      "max_bytes": 28,
+      "tier": 1,
+      "category": "other",
+      "next_byte": "0x22",
+      "source": "seed"
+    },
+    "other.port_to_listen_on": {
+      "en": "port to listen on",
+      "offsets": [
+        95871957
+      ],
+      "max_bytes": 17,
+      "tier": 1,
+      "category": "other",
+      "next_byte": "0x22",
+      "source": "seed"
+    },
+    "other.hostname_to_listen_on": {
+      "en": "hostname to listen on",
+      "offsets": [
+        95872021
+      ],
+      "max_bytes": 21,
+      "tier": 1,
+      "category": "other",
+      "next_byte": "0x22",
+      "source": "seed"
+    },
+    "other.enable_mdns_service_discovery": {
+      "en": "enable mDNS service discovery (defaults hostname to 0.0.0.0)",
+      "offsets": [
+        95872096
+      ],
+      "max_bytes": 60,
+      "tier": 1,
+      "category": "other",
+      "next_byte": "0x22",
+      "source": "seed"
+    },
+    "other.custom_domain_name_for_mdns_se": {
+      "en": "custom domain name for mDNS service (default: opencode.local)",
+      "offsets": [
+        95872209
+      ],
+      "max_bytes": 61,
+      "tier": 1,
+      "category": "other",
+      "next_byte": "0x22",
+      "source": "seed"
+    },
+    "other.additional_domains_to_allow_fo": {
+      "en": "additional domains to allow for CORS",
+      "offsets": [
+        95872337
+      ],
+      "max_bytes": 36,
+      "tier": 1,
+      "category": "other",
+      "next_byte": "0x22",
+      "source": "seed"
+    },
+    "other.model_to_use_in_the_format_of": {
+      "en": "model to use in the format of provider/model",
+      "offsets": [
+        95785162,
+        95860931,
+        96046576
+      ],
+      "max_bytes": 44,
+      "tier": 1,
+      "category": "other",
+      "next_byte": "0x22",
+      "source": "seed"
+    },
+    "other.continue_the_last_session": {
+      "en": "continue the last session",
+      "offsets": [
+        95784811,
+        96044486,
+        96046665
+      ],
+      "max_bytes": 25,
+      "tier": 1,
+      "category": "other",
+      "next_byte": "0x22",
+      "source": "seed"
+    },
+    "other.session_id_to_continue": {
+      "en": "session id to continue",
+      "offsets": [
+        95784895,
+        96044584,
+        96046763
+      ],
+      "max_bytes": 22,
+      "tier": 1,
+      "category": "other",
+      "next_byte": "0x22",
+      "source": "seed"
+    },
+    "other.fork_the_session_when_continui": {
+      "en": "fork the session when continuing (use with --continue or --session)",
+      "offsets": [
+        96044650,
+        96046829
+      ],
+      "max_bytes": 67,
+      "tier": 1,
+      "category": "other",
+      "next_byte": "0x22",
+      "source": "seed"
+    },
+    "other.prompt_to_use": {
+      "en": "prompt to use",
+      "offsets": [
+        96046941
+      ],
+      "max_bytes": 13,
+      "tier": 1,
+      "category": "other",
+      "next_byte": "0x22",
+      "source": "seed"
+    },
+    "other.agent_to_use": {
+      "en": "agent to use",
+      "offsets": [
+        95785250,
+        96046998,
+        97192158,
+        97192775,
+        101318691
+      ],
+      "max_bytes": 12,
+      "tier": 1,
+      "category": "other",
+      "next_byte": "0x22",
       "source": "seed"
     },
     "other.milliseconds_of_silence_after": {

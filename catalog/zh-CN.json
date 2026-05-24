@@ -190,6 +190,86 @@
       "en": "start ACP (Agent Client Protocol) server",
       "zh": "启动 ACP 代理客户端协议服务",
       "status": "translated"
+    },
+    "other.path_to_start_opencode_in": {
+      "en": "path to start opencode in",
+      "zh": "opencode 启动目录",
+      "status": "translated"
+    },
+    "cli.command_desc.show_version_number": {
+      "en": "show version number",
+      "zh": "显示版本号",
+      "status": "translated"
+    },
+    "other.print_logs_to_stderr": {
+      "en": "print logs to stderr",
+      "zh": "日志至 stderr",
+      "status": "translated"
+    },
+    "other.log_level": {
+      "en": "log level",
+      "zh": "级别",
+      "status": "translated"
+    },
+    "other.run_without_external_plugins": {
+      "en": "run without external plugins",
+      "zh": "不加载外部插件运行",
+      "status": "translated"
+    },
+    "other.port_to_listen_on": {
+      "en": "port to listen on",
+      "zh": "监听端口",
+      "status": "translated"
+    },
+    "other.hostname_to_listen_on": {
+      "en": "hostname to listen on",
+      "zh": "监听主机名",
+      "status": "translated"
+    },
+    "other.enable_mdns_service_discovery": {
+      "en": "enable mDNS service discovery (defaults hostname to 0.0.0.0)",
+      "zh": "启用 mDNS 服务发现 (主机名默认 0.0.0.0)",
+      "status": "translated"
+    },
+    "other.custom_domain_name_for_mdns_se": {
+      "en": "custom domain name for mDNS service (default: opencode.local)",
+      "zh": "mDNS 服务的自定义域名 (默认 opencode.local)",
+      "status": "translated"
+    },
+    "other.additional_domains_to_allow_fo": {
+      "en": "additional domains to allow for CORS",
+      "zh": "CORS 允许的额外域名",
+      "status": "translated"
+    },
+    "other.model_to_use_in_the_format_of": {
+      "en": "model to use in the format of provider/model",
+      "zh": "使用的模型 (格式 provider/model)",
+      "status": "translated"
+    },
+    "other.continue_the_last_session": {
+      "en": "continue the last session",
+      "zh": "继续上一个会话",
+      "status": "translated"
+    },
+    "other.session_id_to_continue": {
+      "en": "session id to continue",
+      "zh": "要继续的会话 id",
+      "status": "translated"
+    },
+    "other.fork_the_session_when_continui": {
+      "en": "fork the session when continuing (use with --continue or --session)",
+      "zh": "继续时分叉会话 (配合 --continue 或 --session)",
+      "status": "translated"
+    },
+    "other.prompt_to_use": {
+      "en": "prompt to use",
+      "zh": "提示词",
+      "status": "translated"
+    },
+    "other.agent_to_use": {
+      "en": "agent to use",
+      "zh": "代理",
+      "status": "translated"
     }
   }
 }
